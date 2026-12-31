@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Satay Street — concept preview (unofficial)</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="An unofficial, uncommissioned concept preview of a faster Satay Street site. Their menu, their prices, their ordering links. No orders are taken here.">
+<meta property="og:title" content="Satay Street — concept preview (unofficial)">
+<meta property="og:description" content="Thai street food from Brick Lane since 2009. A lighter concept version of sataystreet.co.uk. Not their official site.">
+<meta property="og:image" content="https://ahmedhamad12.github.io/satay-street-concept/hero.webp">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141210">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23141210'/%3E%3Ctext x='16' y='23' font-size='17' font-family='Helvetica,Arial' font-weight='bold' fill='%23f8f4ea' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{--ink:#141210;--ink2:#3a352f;--paper:#f8f4ea;--line:#e0d8c6;--accent:#98bf43;--max:1120px}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.concept{background:var(--ink);color:#efe7d6;font-size:12.5px;line-height:1.4;letter-spacing:.02em;text-align:center;padding:8px 14px}
+.concept b{color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+header.site{position:sticky;top:0;z-index:40;background:rgba(20,18,16,.96);color:#f8f4ea;border-bottom:1px solid rgba(255,255,255,.08)}
+header.site .wrap{display:flex;align-items:center;gap:18px;height:62px}
+header.site img{width:132px;height:auto}
+nav.top{margin-left:auto;display:flex;gap:20px;font-size:14.5px;letter-spacing:.02em}
+nav.top a{text-decoration:none;opacity:.82}
+nav.top a:hover{opacity:1}
+.btn{display:inline-block;background:var(--accent);color:#141210;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:999px;font-size:14.5px;letter-spacing:.02em;border:1px solid rgba(0,0,0,.15)}
+.btn.ghost{background:transparent;color:#f8f4ea;border:1px solid rgba(255,255,255,.45)}
+.hero{position:relative;background:#0d0c0b;color:#fff}
+.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.92}
+.hero .in{position:absolute;inset:auto 0 0 0;padding:0 0 26px;background:linear-gradient(to top,rgba(8,7,6,.92),rgba(8,7,6,.55) 45%,transparent)}
+.hero h1{font-size:clamp(30px,7.4vw,62px);line-height:1.02;margin:0 0 12px;letter-spacing:-.02em;font-weight:800}
+.hero p.sub{margin:0 0 18px;font-size:clamp(14px,2.6vw,18px);color:#e9e2d2;max-width:40ch}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap}
+.tag{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+section{padding:54px 0}
+h2{font-size:clamp(23px,4.4vw,34px);line-height:1.1;margin:0 0 6px;letter-spacing:-.015em}
+.bl,.lead{color:var(--ink2);margin:0 0 22px;max-width:62ch}
+.order{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
+.order h2{font-size:clamp(20px,3.6vw,26px)}
+.partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:16px 0 14px}
+.partner{display:flex;flex-direction:column;gap:2px;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:13px 15px;background:var(--paper)}
+.partner b{font-size:15.5px}
+.partner span{font-size:13px;color:var(--ink2)}
+.partner:hover{border-color:var(--ink);background:#fff}
+.partner.primary{background:var(--ink);color:#f8f4ea;border-color:var(--ink)}
+.partner.primary span{color:#cfc7b6}
+.fine{font-size:13px;color:#6b6459;margin:0}
+.chips{position:sticky;top:62px;z-index:30;background:var(--paper);border-bottom:1px solid var(--line);padding:10px 0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.chips .row{display:flex;gap:8px;white-space:nowrap;padding:0 20px}
+.chips a{text-decoration:none;font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:#fff}
+.chips a:hover{border-color:var(--ink)}
+.msec{padding:34px 0 0}
+.msec header{margin-bottom:14px}
+.msec h2{font-size:clamp(19px,3.6vw,25px)}
+.msec .bl{margin:2px 0 0;font-size:14.5px}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:0}
+.item{padding:13px 0;border-top:1px solid var(--line)}
+.it{display:flex;align-items:baseline;gap:12px}
+.it h3{font-size:16.5px;margin:0;font-weight:650;letter-spacing:-.005em}
+.pr{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:650;white-space:nowrap}
+.d{margin:4px 0 0;font-size:14px;color:var(--ink2);max-width:70ch}
+.v{display:inline-block;margin-left:7px;font-size:10.5px;font-weight:800;letter-spacing:.06em;vertical-align:2px;border:1px solid #7c8a2e;color:#5d6a1c;border-radius:4px;padding:1px 4px;background:#f2f5e0}
+@media(min-width:760px){.items{grid-template-columns:1fr 1fr;column-gap:44px}}
+.locs{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:760px){.locs{grid-template-columns:1fr 1fr}}
+.loc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 17px}
+.loc-top{display:flex;align-items:center;gap:10px}
+.loc h3{margin:0;font-size:17px}
+.pill{margin-left:auto;font-size:11.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:4px 9px;border-radius:999px;background:#eee9dd;color:#5d5749;white-space:nowrap}
+.pill.open{background:#e4f0c9;color:#42520f}
+.pill.shut{background:#f0e3e3;color:#7a3a3a}
+.addr{margin:8px 0 2px;font-size:14.5px}
+.hrs{margin:0;font-size:13.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.note{margin:8px 0 0;font-size:13.5px;color:#6b6459}
+.loc-links{display:flex;gap:14px;margin-top:10px}
+.mini{font-size:13.5px;font-weight:600;text-decoration:none;border-bottom:1px solid var(--accent)}
+.story{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
+@media(min-width:820px){.story{grid-template-columns:1.15fr .85fr;gap:40px}}
+blockquote{margin:22px 0;padding:0 0 0 18px;border-left:3px solid var(--accent);font-size:17px;color:var(--ink2)}
+.awards{display:flex;align-items:center;gap:14px;margin-top:18px;font-size:13.5px;color:var(--ink2)}
+.awards img{width:78px}
+.shopimg{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(min-width:760px){.gal{grid-template-columns:repeat(4,1fr)}}
+.gal img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;width:100%}
+footer.site{background:var(--ink);color:#d9d1c1;padding:44px 0 30px;font-size:14px}
+footer.site img{width:150px;margin-bottom:18px}
+footer.site a{color:#f8f4ea}
+.fgrid{display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.fgrid{grid-template-columns:1.4fr 1fr 1fr}}
+footer h4{margin:0 0 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.disc{margin-top:26px;padding-top:16px;border-top:1px solid rgba(255,255,255,.14);font-size:12.5px;color:#a89f8e;max-width:80ch}
+.skip{position:absolute;left:-9999px}
+</style>
+</head>
+<body>
+<div class="concept"><b>Concept preview</b> · Not Satay Street's official site · Built by Ahmed Hamad as an unsolicited design idea · Nothing here takes orders</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="#top" aria-label="Satay Street"><img src="logo.webp" width="560" height="266" alt="Satay Street — Bangkok market food"></a>
+    <nav class="top">
+      <a href="#menu">Menu</a>
+      <a href="#locations">Locations</a>
+      <a href="#story">Our story</a>
+    </nav>
+    <a class="btn" href="#order">Order</a>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <img src="hero.webp" width="1400" height="788" fetchpriority="high" alt="Wok-tossed Thai food at Satay Street">
+  <div class="in"><div class="wrap">
+    <span class="tag">Brick Lane · since 2009</span>
+    <h1>Thai street food,<br>the way Bangkok eats it.</h1>
+    <p class="sub">Recipes passed down from Som's mother. A café in Aldgate, market stalls on Petticoat Lane and Brick Lane, and a kitchen at BOXPARK Shoreditch.</p>
+    <div class="cta">
+      <a class="btn" href="#order">Order now</a>
+      <a class="btn ghost" href="#menu">See the menu</a>
+    </div>
+  </div></div>
+</div>
+
+<div class="order" id="order">
+  <div class="wrap">
+    <h2>Order from Satay Street</h2>
+    <p class="lead">Straight from their own ordering page, or through the delivery partners they already work with. This page sends you to them; it doesn't take orders itself.</p>
+    <div class="partners">
+      <a class="partner primary" href="https://www.ordersataystreet.co.uk" target="_blank" rel="noopener"><b>Order direct</b><span>Pickup or delivery · their own system</span></a>
+      <a class="partner" href="https://deliveroo.co.uk/menu/london/aldgate/satay-street/" target="_blank" rel="noopener"><b>Deliveroo</b><span>Aldgate</span></a>
+      <a class="partner" href="https://www.just-eat.co.uk/restaurants-sataystreet-aldgate/menu" target="_blank" rel="noopener"><b>Just Eat</b><span>Aldgate</span></a>
+      <a class="partner" href="https://www.ubereats.com/gb/store/satay-street-aldgate/jDODM9FjSsi_2K5mQk3Sbw" target="_blank" rel="noopener"><b>Uber Eats</b><span>Aldgate</span></a>
+    </div>
+    <p class="fine">Also: <a href="https://sataystreet.co.uk/corporate-orders/" target="_blank" rel="noopener">corporate orders</a> · <a href="https://theodorebigby.co.uk/Satay%20Street%20Allergen%20Policy%20November%202021.pdf" target="_blank" rel="noopener">allergy &amp; intolerance chart</a></p>
+  </div>
+</div>
+
+<div class="chips"><div class="row"><a href="#small-bites">Small bites</a><a href="#rice">With jasmine rice</a><a href="#noodles">Wok noodles</a><a href="#bento">Bento boxes</a><a href="#soup">Tom yum</a><a href="#sides">Sides &amp; extra sauces</a><a href="#sharing">Sharing mains</a><a href="#platters">Sharing platters &amp; sides</a><a href="#drinks">Drinks</a></div></div>
+
+<div class="wrap" id="menu">
+  <section class="msec" style="padding-top:34px">
+    <header>
+      <h2>The menu</h2>
+      <p class="bl">Every item and price below is copied from Satay Street's own ordering page, checked on 31 December 2026. <b>V</b> vegetarian, <b>VG</b> vegan, as their menu states. Ask them about allergens before ordering.</p>
+    </header>
+  </section>
+<section class="msec" id="small-bites"><header><h2>Small bites</h2><p class="bl">Spring rolls, dumplings, bao buns, satay skewers.</p></header><ul class="items"><li class="item"><div class="it"><h3>Chicken Dumplings</h3><span class="pr">£5.79</span></div><p class="d">Shredded duck spring rolls with hoisin sauce</p></li><li class="item"><div class="it"><h3>Prawn Crackers</h3><span class="pr">£3.50</span></div><p class="d">Thai prawn crackers</p></li><li class="item"><div class="it"><h3>Crispy Duck Rolls with Hoisin</h3><span class="pr">£5.79</span></div><p class="d">Shredded duck spring rolls with hoisin sauce</p></li><li class="item"><div class="it"><h3>Spicy Chicken Bites</h3><span class="pr">£5.79</span></div><p class="d">Crispy breaded boneless chicken fillet with our spicy seasoning served with sriracha</p></li><li class="item"><div class="it"><h3>Vegan Summer Rolls<span class="v" title="Vegan">VG</span></h3><span class="pr">£6.95</span></div><p class="d">Fresh rice paper summer rolls with rice noodle, avocado, salad and refreshing peanut dip</p></li><li class="item"><div class="it"><h3>Tofu Peanut Skewers<span class="v" title="Vegan">VG</span></h3><span class="pr">£5.79</span></div><p class="d">A high protein appetizer of crispy tofu skewers served with Homemade veggie pickled and our signature peanut sauce</p></li><li class="item"><div class="it"><h3>Vegetarian Spring Rolls<span class="v" title="Vegan">VG</span></h3><span class="pr">£5.79</span></div><p class="d">Homemade vegetarian spring rolls served with sweet chili sauce</p></li><li class="item"><div class="it"><h3>Vegetable Dumplings<span class="v" title="Vegetarian">V</span></h3><span class="pr">£5.79</span></div><p class="d">Grilled vegetable dumplings, served with a spiced vinegar dipping sauce</p></li><li class="item"><div class="it"><h3>Bao Bun Chicken Satay and Peanuts Sauce</h3><span class="pr">£5.79</span></div><p class="d">Steamed fluffy bao bun with Chicken Satay and peanut sauce. Served with Homemade veggie pickled</p></li><li class="item"><div class="it"><h3>Bao Bun Massaman Beef</h3><span class="pr">£5.79</span></div><p class="d">Steamed fluffy bao bun with Beef and Massaman curry sauce, topped with Peanuts</p></li><li class="item"><div class="it"><h3>Bao Bun Tofu Peanuts Sauce<span class="v" title="Vegetarian">V</span></h3><span class="pr">£5.79</span></div><p class="d">Steamed fluffy bao bun with tofu and peanut sauce. Served with Homemade veggie pickled</p></li></ul></section>
+<section class="msec" id="rice"><header><h2>With jasmine rice</h2><p class="bl">Their curries and stir-fries, on rice.</p></header><ul class="items"><li class="item"><div class="it"><h3>Thai Green Curry Chicken</h3><span class="pr">£9.96</span></div><p class="d">Thai green curry Chicken with a smooth but spicy taste. Cooked with aubergine, bamboo shoots, and coconut milk, served with rice</p></li><li class="item"><div class="it"><h3>Stir Fry Chilli &amp; Basil (Beef)</h3><span class="pr">£10.79</span></div><p class="d">Stir-fried Beef with Thai Basil and red chilies in a fiery sauce, served with Jasmine rice</p></li><li class="item"><div class="it"><h3>Chicken Satay and Peanut Sauce</h3><span class="pr">£9.96</span></div><p class="d">Chicken Satay with our signature peanut sauce served with Jasmine rice and homemade pickle</p></li><li class="item"><div class="it"><h3>Stir Fry Chilli &amp; Basil (Chicken)</h3><span class="pr">£9.96</span></div><p class="d">Stir-fried Chicken with Thai Basil and red chilies in a fiery sauce, served with Jasmine rice</p></li><li class="item"><div class="it"><h3>Stir Fry Chilli &amp; Basil (Prawn)</h3><span class="pr">£10.79</span></div><p class="d">Stir-fried Prawns with Thai Basil and red chilies in a fiery sauce, served with Jasmine rice</p></li><li class="item"><div class="it"><h3>Red Curry Chicken</h3><span class="pr">£9.96</span></div><p class="d">Red Curry Chicken Breast, smooth but spicy taste served with rice</p></li><li class="item"><div class="it"><h3>Massaman Beef</h3><span class="pr">£10.79</span></div><p class="d">Beef Massaman curry, smooth and creamy with coconut milk, tamarind, potato, onion, and peanut served with rice</p></li><li class="item"><div class="it"><h3>Stir Fry Chilli &amp; Basil Tofu<span class="v" title="Vegan">VG</span></h3><span class="pr">£9.96</span></div><p class="d">Stir-fried Tofu with Thai Basil and red chilies in a fiery sauce, served with Jasmine rice</p></li><li class="item"><div class="it"><h3>Thai Green Curry Tofu<span class="v" title="Vegetarian">V</span></h3><span class="pr">£9.96</span></div><p class="d">Thai green curry Tofu with a smooth but spicy taste. Cooked with aubergine, bamboo shoots, and coconut milk. Served with rice</p></li><li class="item"><div class="it"><h3>Crispy Tofu with Peanut Sauce<span class="v" title="Vegan">VG</span></h3><span class="pr">£9.96</span></div><p class="d">Crispy Tofu with our signature peanut sauce served with Jasmine rice and homemade pickle</p></li></ul></section>
+<section class="msec" id="noodles"><header><h2>Wok noodles</h2><p class="bl">Pad Thai, wok-tossed to order.</p></header><ul class="items"><li class="item"><div class="it"><h3>Pad Thai Prawns</h3><span class="pr">£10.79</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp;amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Pad Thai Chicken</h3><span class="pr">£9.96</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp;amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Pad Thai Beef</h3><span class="pr">£10.79</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp;amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Pad Thai Tofu<span class="v" title="Vegetarian">V</span></h3><span class="pr">£9.96</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp;amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Pad Thai Vegan<span class="v" title="Vegan">VG</span></h3><span class="pr">£9.58</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp; sour, stir-fry rice noodles with tamarind, palm sugar. (without egg for vegan)</p></li></ul></section>
+<section class="msec" id="bento"><header><h2>Bento boxes</h2><p class="bl">A main, spring rolls and vegetable stir-fry in one box.</p></header><ul class="items"><li class="item"><div class="it"><h3>Bento Box Red Curry Chicken</h3><span class="pr">£13.29</span></div><p class="d">Special Thai Bento - Red Curry Chicken Breast, smooth but spicy taste served with Jasmine rice. Comes with homemade Vegetarian Spring Rolls and Vegetable Stir Fry</p></li><li class="item"><div class="it"><h3>Bento Box Beef Massaman</h3><span class="pr">£14.13</span></div><p class="d">Special Thai Bento - Beef massaman curry, smooth and creamy with coconut milk, tamarind, potato, onion, and peanut served with rice. Comes with homemade Vegetarian Spring Rolls and Vegetable Stir Fry</p></li><li class="item"><div class="it"><h3>Bento Box Chicken Satay</h3><span class="pr">£13.29</span></div><p class="d">Special Thai Bento - Chicken Satay with our signature peanut sauce served with Jasmine rice. Comes with homemade Vegetarian Spring Rolls and Vegetable Stir Fry</p></li><li class="item"><div class="it"><h3>Bento Box Green Curry Chicken</h3><span class="pr">£13.29</span></div><p class="d">Special Thai Bento - Green curry chicken has a smooth but spicy taste. Cooked with aubergine, bamboo shoots, and coconut milk served with Jasmine rice. Comes with homemade Vegetarian Spring Rolls and Vegetable Stir Fry</p></li><li class="item"><div class="it"><h3>Bento Box Green Curry Tofu<span class="v" title="Vegetarian">V</span></h3><span class="pr">£13.29</span></div><p class="d">Special Thai Bento - Green Curry Tofu with a smooth but spicy taste. Cooked with aubergine, bamboo shoots, and coconut milk served with Jasmine rice. Comes with homemade Vegetarian Spring Rolls and Vegetable Stir Fry</p></li><li class="item"><div class="it"><h3>Bento Box Crispy Tofu Peanut Sauce<span class="v" title="Vegetarian">V</span></h3><span class="pr">£13.29</span></div><p class="d">Special Thai Bento - Crispy tofu with our signature peanut sauce served with Jasmine rice. Comes with homemade Vegetarian Spring Rolls and Vegetable Stir Fry</p></li></ul></section>
+<section class="msec" id="soup"><header><h2>Tom yum</h2><p class="bl">Hot and sour soup, made with their own paste.</p></header><ul class="items"><li class="item"><div class="it"><h3>Tofu Tom Yum Soup</h3><span class="pr">£6.25</span></div><p class="d">Thailand&#x27;s most loved spicy soup with tofu, mushrooms and aromatic Thai herbs</p></li><li class="item"><div class="it"><h3>Chicken Tom Yum Soup</h3><span class="pr">£6.25</span></div><p class="d">Thailand&#x27;s most loved spicy soup with chicken, mushrooms and aromatic Thai herbs</p></li><li class="item"><div class="it"><h3>Prawn Tom Yum Soup</h3><span class="pr">£7.08</span></div><p class="d">Thailand&#x27;s most loved spicy soup with prawns, mushrooms and aromatic Thai herbs</p></li></ul></section>
+<section class="msec" id="sides"><header><h2>Sides &amp; extra sauces</h2><p class="bl">Rice, pickles and the sauces people ask for by name.</p></header><ul class="items"><li class="item"><div class="it"><h3>Rice<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.92</span></div><p class="d">Steamed Jasmine Rice</p></li><li class="item"><div class="it"><h3>Green Curry Sauce<span class="v" title="Vegan">VG</span></h3><span class="pr">£1.50</span></div><p class="d">Green Curry Sauce</p></li><li class="item"><div class="it"><h3>Fresh Chilli<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.00</span></div><p class="d">Homemade Veggie Pickle</p></li><li class="item"><div class="it"><h3>Homemade Pickle<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.00</span></div><p class="d">Homemade Veggie Pickle</p></li><li class="item"><div class="it"><h3>Sriracha Chilli Sauce<span class="v" title="Vegan">VG</span></h3><span class="pr">£1.00</span></div><p class="d">Sriracha Chili Sauce</p></li><li class="item"><div class="it"><h3>Chilli Fishy Sauce</h3><span class="pr">£1.50</span></div><p class="d">Fresh chilli with fish sauce</p></li><li class="item"><div class="it"><h3>Peanut Sauce<span class="v" title="Vegan">VG</span></h3><span class="pr">£1.50</span></div><p class="d">Signature Peanut Sauce</p></li><li class="item"><div class="it"><h3>Crispy Onions<span class="v" title="Vegan">VG</span></h3><span class="pr">£1.00</span></div><p class="d">Crispy Onions</p></li><li class="item"><div class="it"><h3>Chilli Oil<span class="v" title="Vegan">VG</span></h3><span class="pr">£1.50</span></div><p class="d">Chili Oil</p></li><li class="item"><div class="it"><h3>Sweet Chilli Sauce<span class="v" title="Vegan">VG</span></h3><span class="pr">£1.00</span></div><p class="d">Sweet Chili Sauce</p></li></ul></section>
+<section class="msec" id="sharing"><header><h2>Sharing mains (4-6 people)</h2><p class="bl">Big trays, recommended with rice.</p></header><ul class="items"><li class="item"><div class="it"><h3>Pad Krapow Prawn Sharing (4-6ppl)</h3><span class="pr">£49.96</span></div><p class="d">Stir-fried Prawns with Thai Basil and red chilies in a fiery sauce</p></li><li class="item"><div class="it"><h3>Massaman Beef Sharing (4-6ppl)</h3><span class="pr">£49.96</span></div><p class="d">Beef massaman curry, smooth and creamy with coconut milk, tamarind, potato, onion, and peanut</p></li><li class="item"><div class="it"><h3>Pad Krapow Chicken Sharing (4-6ppl)</h3><span class="pr">£41.63</span></div><p class="d">Stir-fried Chicken with Thai Basil and red chilies in a fiery sauce</p></li><li class="item"><div class="it"><h3>Chicken Satay and Peanut Sauce Sharing (4-6ppl)</h3><span class="pr">£41.63</span></div><p class="d">Chicken Satay with our signature peanut sauce served with mixed salad and homemade pickle</p></li><li class="item"><div class="it"><h3>Thai Green Curry Chicken Sharing (4-6ppl)</h3><span class="pr">£41.63</span></div><p class="d">Thai green curry Chicken with a smooth but spicy taste. Cooked with aubergine, bamboo shoots, and coconut milk</p></li><li class="item"><div class="it"><h3>Pad Krapow Beef Sharing (4-6ppl)</h3><span class="pr">£49.96</span></div><p class="d">Stir-fried Beef with Thai Basil and red chilies in a fiery sauce</p></li><li class="item"><div class="it"><h3>Red Curry Chicken Sharing (4-6ppl)</h3><span class="pr">£41.63</span></div><p class="d">Red Curry Chicken Breast, smooth but spicy taste</p></li><li class="item"><div class="it"><h3>Stir Fry Mix Veg &amp; Mushroom Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£41.63</span></div><p class="d">Stir-fry mix vegetables &amp; mushrooms for sharing. Recommended for Vegan and Vegetarian</p></li><li class="item"><div class="it"><h3>Crispy Tofu with Peanut Sauce Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£41.63</span></div><p class="d">Crispy Tofu with our signature peanut sauce, served with salad and homemade pickle</p></li><li class="item"><div class="it"><h3>Thai Green Curry Tofu Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£41.63</span></div><p class="d">Thai green curry Tofu with a smooth but spicy taste. Cooked with aubergine, bamboo shoots, and coconut milk</p></li><li class="item"><div class="it"><h3>Pad Krapow Tofu Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£41.63</span></div><p class="d">Stir-fried Tofu with Thai Basil and red chilies in a fiery sauce</p></li><li class="item"><div class="it"><h3>Pad Thai Chicken Sharing (4-6ppl)</h3><span class="pr">£58.29</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Pad Thai Prawns Sharing</h3><span class="pr">£66.63</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Pad Thai Beef Sharing (4-6ppl)</h3><span class="pr">£66.63</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Pad Thai Tofu Sharing (4-6ppl)<span class="v" title="Vegetarian">V</span></h3><span class="pr">£58.29</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp; sour, stir-fry rice noodles with tamarind, palm sugar, and eggs</p></li><li class="item"><div class="it"><h3>Tofu Pad Thai Vegan Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£58.29</span></div><p class="d">Thailand&#x27;s famous national dish is vibrantly sweet &amp; sour, stir-fry rice noodles with tamarind, palm sugar. (without egg for vegan)</p></li></ul></section>
+<section class="msec" id="platters"><header><h2>Sharing platters &amp; sides (4-6 people)</h2><p class="bl">For the office, or a table of friends.</p></header><ul class="items"><li class="item"><div class="it"><h3>Mix Platter for Four</h3><span class="pr">£32.92</span></div><p class="d">Mix platter plate includes: 4x Vegetable Spring Rolls, 4x Crispy Duck Rolls, 8x Chicken Dumplings, 4x Chicken Satay Bao Buns. Vegetarian Spring Rolls Description Homemade vegetarian spring rolls served with sweet chili sauce. Ingredient Spring roll pastry , salt, sugar, black pepper, mushroom powder, bean vermicelli, mushroom dried, sweetcorn, cabbage, carrot. Allergen Gluten. Dietary Nuts free, Dairy f</p></li><li class="item"><div class="it"><h3>Mix Platter for Two</h3><span class="pr">£16.58</span></div><p class="d">Mix platter plate includes: 2x Vegetable Spring Rolls, 2x Crispy Duck Rolls, 4x Chicken Dumplings, 2x Chicken Satay Bao Buns. Vegetarian Spring Rolls Description Homemade vegetarian spring rolls served with sweet chili sauce. Ingredient Spring roll pastry , salt, sugar, black pepper, mushroom powder, bean vermicelli, mushroom dried, sweetcorn, cabbage, carrot. Allergen Gluten. Dietary Nuts free, Dairy f</p></li><li class="item"><div class="it"><h3>Deluxe Platter for Two</h3><span class="pr">£20.75</span></div><p class="d">Deluxe platter plate includes: 2x Vegetable Spring Rolls, 2x Crispy Duck Rolls, 4x Chicken Dumplings, 2x Chicken Satay Skewers and 2x Beef Massaman Boa Buns. Vegetarian Spring Rolls Description Homemade vegetarian spring rolls served with sweet chili sauce. Ingredient Spring roll pastry , salt, sugar, black pepper, mushroom powder, bean vermicelli, mushroom dried, sweetcorn, cabbage, carrot. Allergen Gl</p></li><li class="item"><div class="it"><h3>Deluxe Platter for Four</h3><span class="pr">£41.25</span></div><p class="d">Deluxe platter plate includes: 4x Vegetable Spring Rolls, 4x Crispy Duck Rolls, 8x Chicken Dumplings, 4x Chicken Satay Skewers and 4x Beef Massaman Boa Buns. Vegetarian Spring Rolls Description Homemade vegetarian spring rolls served with sweet chili sauce. Ingredient Spring roll pastry , salt, sugar, black pepper, mushroom powder, bean vermicelli, mushroom dried, sweetcorn, cabbage, carrot. Allergen Gl</p></li><li class="item"><div class="it"><h3>Mix of Bao Buns</h3><span class="pr">£46.63</span></div><p class="d">Steamed fluffy bao bun platter plate. Includes 4x Chicken Satay and Peanuts Sauce Bao Bun, 4x Beef Massaman Bao Bun and 2x Tofu Peanuts Sauce Bao Bun. Chicken Satay Ingredient Chicken, bao bun , pickle, cucumber, carrot, cabbage, white vinegar, red onion, coriander, crispy onion, tamarind juice, coconut milk, oil, salt, palm sugar, demerara sugar, roasted peanuts , honey, ground turmeric powder, coriand</p></li><li class="item"><div class="it"><h3>Vegan Jay Platter for Four<span class="v" title="Vegetarian">V</span></h3><span class="pr">£32.92</span></div><p class="d">Vegan platter plates include: 4x Vegetable Spring Rolls, 8x Vegetable Dumplings, 8x Tofu Skewers, 4x Vegan Summer Rolls. Vegetarian Spring Rolls Description Homemade vegetarian spring rolls served with sweet chili sauce. Ingredient Spring roll pastry, salt, sugar, black pepper, mushroom powder, bean vermicelli, mushroom dried, sweetcorn, cabbage, carrot. Allergen Gluten. Dietary Nuts free, Dairy free, V</p></li><li class="item"><div class="it"><h3>Vegan Jay Platter for Two<span class="v" title="Vegetarian">V</span></h3><span class="pr">£16.58</span></div><p class="d">Vegan platter plates include: 2x Vegetable Spring Rolls, 4x Vegetable Dumplings, 4x Tofu Skewers, 2x Vegan Summer Rolls. Vegetarian Spring Rolls Description Homemade vegetarian spring rolls served with sweet chili sauce. Ingredient Spring roll pastry , salt, sugar, black pepper, mushroom powder, bean vermicelli, mushroom dried, sweetcorn, cabbage, carrot. Allergen Gluten. Dietary Nuts free, Dairy free,</p></li><li class="item"><div class="it"><h3>Vegetarian Spring Rolls Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£29.96</span></div><p class="d">Homemade vegetarian spring rolls served with sweet chili sauce</p></li><li class="item"><div class="it"><h3>Spicy Cucumber Salad Sharing (4-6ppl)</h3><span class="pr">£25.00</span></div><p class="d">Spicy Cucumber Salad is a refreshing and flavorful Thai dish. Crunchy cucumber tossed in roasted glutinous rice and Thai spices</p></li><li class="item"><div class="it"><h3>Broccoli &amp; Sesame Dressing Salad Sharing (4-6ppl)</h3><span class="pr">£35.00</span></div><p class="d">Broccoli and sesame Dressing Salad is simple but delicious. It consists of steamed broccoli, red peppers, and walnuts, mixed with a super flavorful Asian-style sesame dressing</p></li><li class="item"><div class="it"><h3>Asian Potatoes Salad Sharing (4-6ppl)</h3><span class="pr">£25.00</span></div><p class="d">Potatoes Salad is one of the most exciting salads you will ever have. A sweet, salty, spicy dressing over potatoes and crusty roasted cashew nuts contrasts with the texture and flavor of fresh Thai herbs and peanuts</p></li><li class="item"><div class="it"><h3>Mixed Salad with Homemade Veggie Pickle Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£15.00</span></div><p class="d">Mixed Salad with Homemade Veggie Pickle</p></li><li class="item"><div class="it"><h3>Steamed Jasmine Rice Sharing (4-6ppl)<span class="v" title="Vegan">VG</span></h3><span class="pr">£16.67</span></div><p class="d">Steamed Jasmine Rice</p></li></ul></section>
+<section class="msec" id="drinks"><header><h2>Drinks</h2><p class="bl">Soft drinks and water.</p></header><ul class="items"><li class="item"><div class="it"><h3>Fentimans Elder Flower<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.92</span></div></li><li class="item"><div class="it"><h3>San Pellegrino Sparking Water<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.67</span></div></li><li class="item"><div class="it"><h3>San Pellegrino Melograno &amp; Arancia<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.67</span></div></li><li class="item"><div class="it"><h3>Still Water<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.08</span></div></li><li class="item"><div class="it"><h3>Coconut Water<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.92</span></div></li><li class="item"><div class="it"><h3>Fentimans Rose Lemonade<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.92</span></div></li><li class="item"><div class="it"><h3>San Pellegrino Aranciata<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.67</span></div></li><li class="item"><div class="it"><h3>Diet Coke<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.46</span></div></li><li class="item"><div class="it"><h3>Coke<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.46</span></div></li><li class="item"><div class="it"><h3>Aloe Vera Drink<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.92</span></div></li><li class="item"><div class="it"><h3>San Pellegrino Limonata<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.67</span></div></li><li class="item"><div class="it"><h3>Coke Zero<span class="v" title="Vegan">VG</span></h3><span class="pr">£2.46</span></div></li></ul></section>
+</div>
+
+<section id="locations">
+  <div class="wrap">
+    <h2>Four places to find them</h2>
+    <p class="lead">Opening hours as they're listed on sataystreet.co.uk. Times are London time and the green pill is worked out live.</p>
+    <div class="locs">
+<article class="loc" data-sched='{"0": [[660, 990]], "1": [[660, 990]], "2": [[660, 990]], "3": [[660, 990]], "4": [[660, 990]]}' data-name="Satay Street Café">
+  <div class="loc-top"><h3>Satay Street Café</h3><span class="pill" data-pill>—</span></div>
+  <p class="addr">15 Goulston Street, London E1 7TP</p>
+  <p class="hrs">Mon–Fri 11:00–16:30 · closed Sat &amp; Sun</p>
+  <p class="note">Their first sit-down site, a minute from Aldgate East.</p>
+  <div class="loc-links"><a class="mini" href="https://www.google.com/maps/search/?api=1&query=Satay+Street+Cafe+15+Goulston+Street+London+E1+7TP" target="_blank" rel="noopener">Directions</a><a class="mini" href="tel:+442074260017">020 7426 0017</a></div>
+</article>
+<article class="loc" data-sched='{"0": [[660, 840]], "1": [[660, 840]], "2": [[660, 840]], "3": [[660, 840]], "4": [[660, 840]]}' data-name="Petticoat Lane Market">
+  <div class="loc-top"><h3>Petticoat Lane Market</h3><span class="pill" data-pill>—</span></div>
+  <p class="addr">38 Goulston Street, London E1 7TP</p>
+  <p class="hrs">Mon–Fri 11:00–14:00 · closed Sat &amp; Sun</p>
+  <p class="note">The market stall, lunch only.</p>
+  <div class="loc-links"><a class="mini" href="https://www.google.com/maps/search/?api=1&query=Petticoat+Lane+Market+38+Goulston+Street+London+E1+7TP" target="_blank" rel="noopener">Directions</a></div>
+</article>
+<article class="loc" data-sched='{"6": [[660, 930]]}' data-name="Brick Lane Market">
+  <div class="loc-top"><h3>Brick Lane Market</h3><span class="pill" data-pill>—</span></div>
+  <p class="addr">Brick Lane, London E1 6RU</p>
+  <p class="hrs">Sunday 11:00–15:30 · Sundays only</p>
+  <p class="note">Sunday market stall, where Satay Street started in 2009.</p>
+  <div class="loc-links"><a class="mini" href="https://www.google.com/maps/search/?api=1&query=Brick+Lane+Market+London+E1+6RU" target="_blank" rel="noopener">Directions</a></div>
+</article>
+<article class="loc" data-sched='{"0": [[720, 900], [1020, 1290]], "1": [[720, 1320]], "2": [[720, 1320]], "3": [[720, 1320]], "4": [[720, 1320]], "5": [[720, 1320]], "6": [[720, 1260]]}' data-name="BOXPARK Shoreditch">
+  <div class="loc-top"><h3>BOXPARK Shoreditch</h3><span class="pill" data-pill>—</span></div>
+  <p class="addr">Unit 56, 2-10 Bethnal Green Road, London E1 6GY</p>
+  <p class="hrs">Mon 12:00–15:00 &amp; 17:00–21:30 · Tue–Sat 12:00–22:00 · Sun 12:00–21:00</p>
+  <p class="note">Inside BOXPARK, late most nights.</p>
+  <div class="loc-links"><a class="mini" href="https://www.google.com/maps/search/?api=1&query=Satay+Street+Boxpark+Shoreditch+2-10+Bethnal+Green+Road+E1+6GY" target="_blank" rel="noopener">Directions</a></div>
+</article>
+    </div>
+  </div>
+</section>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <h2>Our story</h2>
+      <p class="lead">Satay Street started as a street food stall on Brick Lane in 2009, then moved to Petticoat Lane Market food court. Same recipes, same family.</p>
+      <blockquote>“Using recipes passed down from my mother, our curry, tofu and satay dishes are served up in traditional and unique ways. Enjoy on a bed of rice, wrapped tight in a tortilla, or accompanied with salad.”<br><span style="font-size:14px">— Som and the Satay Street team</span></blockquote>
+      <p class="lead">In Bangkok the way you say “good eating” is <b lang="th">กินข้าวให้อร่อย</b> — <i>kin kao hai aroi</i>. Their satay marinade is built on fourteen ingredients, turmeric, lemongrass, galangal, tamarind and palm sugar among them.</p>
+      <div class="awards">
+        <img src="https://sataystreet.co.uk/wp-content/uploads/logos/British-Street-Food-Awards-2021.jpg" alt="British Street Food Awards 2021 finalist" width="78" height="55" loading="lazy">
+        <span>British Street Food Awards 2021 finalist</span>
+      </div>
+    </div>
+    <div class="shopimg"><img src="shop.webp" width="760" height="950" loading="lazy" alt="The Satay Street café front on Goulston Street"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>From the stalls</h2>
+    <p class="lead">Their own photos.</p>
+    <div class="gal">
+      <img src="g1.webp" width="620" height="620" loading="lazy" alt="Pad Thai in a Satay Street box">
+      <img src="g2.webp" width="620" height="620" loading="lazy" alt="Spring rolls and skewers on the stall">
+      <img src="g3.webp" width="620" height="620" loading="lazy" alt="Bao buns being made">
+      <img src="g4.webp" width="620" height="620" loading="lazy" alt="Noodles on the wok">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <img src="logo.webp" width="560" height="266" alt="Satay Street">
+    <div class="fgrid">
+      <div>
+        <h4>Satay Street Café</h4>
+        <ul>
+          <li>15 Goulston Street, London E1 7TP</li>
+          <li><a href="tel:+442074260017">020 7426 0017</a></li>
+          <li><a href="mailto:info@sataystreet.co.uk">info@sataystreet.co.uk</a></li>
+          <li>Mon–Fri 11:00–16:30</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Order</h4>
+        <ul>
+          <li><a href="https://www.ordersataystreet.co.uk" target="_blank" rel="noopener">Order direct</a></li>
+          <li><a href="https://deliveroo.co.uk/menu/london/aldgate/satay-street/" target="_blank" rel="noopener">Deliveroo</a></li>
+          <li><a href="https://www.just-eat.co.uk/restaurants-sataystreet-aldgate/menu" target="_blank" rel="noopener">Just Eat</a></li>
+          <li><a href="https://www.ubereats.com/gb/store/satay-street-aldgate/jDODM9FjSsi_2K5mQk3Sbw" target="_blank" rel="noopener">Uber Eats</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/SatayStreetUK" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=61558677217404" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://www.tiktok.com/@sataystreetuk" target="_blank" rel="noopener">TikTok</a></li>
+          <li><a href="https://twitter.com/sataystreetuk" target="_blank" rel="noopener">X / Twitter</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="disc">This is an unofficial concept page, built by Ahmed Hamad as an unsolicited idea and not commissioned by Satay Street. The menu, prices, opening hours, photos, logo and story are theirs, copied from sataystreet.co.uk and their own ordering page on 31 December 2026; nothing here is invented. It takes no orders and no payments — every order button goes to their real pages. If Satay Street would like it taken down, it goes down.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var days=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+  function londonNow(){
+    var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/London',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var o={};p.forEach(function(x){o[x.type]=x.value});
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+    return {d:map[o.weekday],m:parseInt(o.hour,10)*60+parseInt(o.minute,10)};
+  }
+  function fmt(m){var h=Math.floor(m/60),mm=m%60;return (h<10?'0':'')+h+':'+(mm<10?'0':'')+mm}
+  var now=londonNow();
+  document.querySelectorAll('.loc').forEach(function(el){
+    var sched=JSON.parse(el.getAttribute('data-sched')||'{}');
+    var pill=el.querySelector('[data-pill]'); if(!pill) return;
+    var today=sched[String(now.d)]||[];
+    var open=null;
+    for(var i=0;i<today.length;i++){ if(now.m>=today[i][0]&&now.m<today[i][1]) open=today[i]; }
+    if(open){pill.textContent='Open until '+fmt(open[1]);pill.className='pill open';return}
+    var later=null;
+    for(var j=0;j<today.length;j++){ if(today[j][0]>now.m){later=today[j];break} }
+    if(later){pill.textContent='Opens '+fmt(later[0]);pill.className='pill shut';return}
+    for(var k=1;k<=7;k++){
+      var d=(now.d+k)%7, s=sched[String(d)]||[];
+      if(s.length){pill.textContent='Closed · '+days[d]+' '+fmt(s[0][0]);pill.className='pill shut';return}
+    }
+    pill.textContent='Closed';pill.className='pill shut';
+  });
+  document.querySelectorAll('.chips a').forEach(function(a){
+    a.addEventListener('click',function(e){
+      var t=document.querySelector(a.getAttribute('href'));
+      if(!t) return; e.preventDefault();
+      var y=t.getBoundingClientRect().top+window.pageYOffset-112;
+      window.scrollTo({top:y,behavior:'smooth'});
+      history.replaceState(null,'',a.getAttribute('href'));
+    });
+  });
+})();
+</script>
+</body>
+</html>
