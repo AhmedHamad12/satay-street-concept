@@ -25,14 +25,17 @@ a{color:inherit}
 header.site{position:sticky;top:0;z-index:40;background:rgba(20,18,16,.96);color:#f8f4ea;border-bottom:1px solid rgba(255,255,255,.08)}
 header.site .wrap{display:flex;align-items:center;gap:18px;height:62px}
 header.site img{width:132px;height:auto}
-nav.top{margin-left:auto;display:flex;gap:20px;font-size:14.5px;letter-spacing:.02em}
+nav.top{margin-left:auto;display:none;gap:20px;font-size:14.5px;letter-spacing:.02em}
+@media(min-width:720px){nav.top{display:flex}}
+header.site .btn{margin-left:auto}
+@media(min-width:720px){header.site .btn{margin-left:0}}
 nav.top a{text-decoration:none;opacity:.82}
 nav.top a:hover{opacity:1}
 .btn{display:inline-block;background:var(--accent);color:#141210;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:999px;font-size:14.5px;letter-spacing:.02em;border:1px solid rgba(0,0,0,.15)}
 .btn.ghost{background:transparent;color:#f8f4ea;border:1px solid rgba(255,255,255,.45)}
-.hero{position:relative;background:#0d0c0b;color:#fff}
-.hero img{width:100%;aspect-ratio:16/9;object-fit:cover;opacity:.92}
-.hero .in{position:absolute;inset:auto 0 0 0;padding:0 0 26px;background:linear-gradient(to top,rgba(8,7,6,.92),rgba(8,7,6,.55) 45%,transparent)}
+.hero{position:relative;background:#0d0c0b;color:#fff;display:flex;align-items:flex-end;min-height:clamp(430px,80vh,660px);overflow:hidden}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.88}
+.hero .in{position:relative;width:100%;padding:0 0 30px;background:linear-gradient(to top,rgba(8,7,6,.94),rgba(8,7,6,.62) 48%,rgba(8,7,6,.18) 78%,transparent)}
 .hero h1{font-size:clamp(30px,7.4vw,62px);line-height:1.02;margin:0 0 12px;letter-spacing:-.02em;font-weight:800}
 .hero p.sub{margin:0 0 18px;font-size:clamp(14px,2.6vw,18px);color:#e9e2d2;max-width:40ch}
 .hero .cta{display:flex;gap:10px;flex-wrap:wrap}
@@ -101,7 +104,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 </style>
 </head>
 <body>
-<div class="concept"><b>Concept preview</b> · Not Satay Street's official site · Built by Ahmed Hamad as an unsolicited design idea · Nothing here takes orders</div>
+<div class="concept"><b>Concept preview</b> · Not Satay Street's official site · No orders taken here</div>
 
 <header class="site">
   <div class="wrap">
@@ -117,7 +120,7 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 
 <main id="top">
 <div class="hero">
-  <img src="hero.webp" width="1400" height="788" fetchpriority="high" alt="Wok-tossed Thai food at Satay Street">
+  <img class="bg" src="hero.webp" width="1400" height="788" fetchpriority="high" alt="Wok-tossed Thai food at Satay Street">
   <div class="in"><div class="wrap">
     <span class="tag">Brick Lane · since 2009</span>
     <h1>Thai street food,<br>the way Bangkok eats it.</h1>
@@ -168,28 +171,28 @@ footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
     <h2>Four places to find them</h2>
     <p class="lead">Opening hours as they're listed on sataystreet.co.uk. Times are London time and the green pill is worked out live.</p>
     <div class="locs">
-<article class="loc" data-sched='{"0": [[660, 990]], "1": [[660, 990]], "2": [[660, 990]], "3": [[660, 990]], "4": [[660, 990]]}' data-name="Satay Street Café">
+<article class="loc" data-sched='{"1": [[660, 990]], "2": [[660, 990]], "3": [[660, 990]], "4": [[660, 990]], "5": [[660, 990]]}' data-name="Satay Street Café">
   <div class="loc-top"><h3>Satay Street Café</h3><span class="pill" data-pill>—</span></div>
   <p class="addr">15 Goulston Street, London E1 7TP</p>
   <p class="hrs">Mon–Fri 11:00–16:30 · closed Sat &amp; Sun</p>
   <p class="note">Their first sit-down site, a minute from Aldgate East.</p><p class="extra">£10–20 a head · dine-in, takeaway and delivery</p>
   <div class="loc-links"><a class="mini" href="https://www.google.com/maps/search/?api=1&query=Satay+Street+Cafe+15+Goulston+Street+London+E1+7TP" target="_blank" rel="noopener">Directions</a><a class="mini" href="tel:+442074260017">020 7426 0017</a></div>
 </article>
-<article class="loc" data-sched='{"0": [[660, 840]], "1": [[660, 840]], "2": [[660, 840]], "3": [[660, 840]], "4": [[660, 840]]}' data-name="Petticoat Lane Market">
+<article class="loc" data-sched='{"1": [[660, 840]], "2": [[660, 840]], "3": [[660, 840]], "4": [[660, 840]], "5": [[660, 840]]}' data-name="Petticoat Lane Market">
   <div class="loc-top"><h3>Petticoat Lane Market</h3><span class="pill" data-pill>—</span></div>
   <p class="addr">38 Goulston Street, London E1 7TP</p>
   <p class="hrs">Mon–Fri 11:00–14:00 · closed Sat &amp; Sun</p>
   <p class="note">The market stall, lunch only.</p>
   <div class="loc-links"><a class="mini" href="https://www.google.com/maps/search/?api=1&query=Petticoat+Lane+Market+38+Goulston+Street+London+E1+7TP" target="_blank" rel="noopener">Directions</a></div>
 </article>
-<article class="loc" data-sched='{"6": [[660, 930]]}' data-name="Brick Lane Market">
+<article class="loc" data-sched='{"0": [[660, 930]]}' data-name="Brick Lane Market">
   <div class="loc-top"><h3>Brick Lane Market</h3><span class="pill" data-pill>—</span></div>
   <p class="addr">Brick Lane, London E1 6RU</p>
   <p class="hrs">Sunday 11:00–15:30 · Sundays only</p>
   <p class="note">Sunday market stall, where Satay Street started in 2009.</p>
   <div class="loc-links"><a class="mini" href="https://www.google.com/maps/search/?api=1&query=Brick+Lane+Market+London+E1+6RU" target="_blank" rel="noopener">Directions</a></div>
 </article>
-<article class="loc" data-sched='{"0": [[720, 900], [1020, 1290]], "1": [[720, 1320]], "2": [[720, 1320]], "3": [[720, 1320]], "4": [[720, 1320]], "5": [[720, 1320]], "6": [[720, 1260]]}' data-name="BOXPARK Shoreditch">
+<article class="loc" data-sched='{"1": [[720, 900], [1020, 1290]], "2": [[720, 1320]], "3": [[720, 1320]], "4": [[720, 1320]], "5": [[720, 1320]], "6": [[720, 1320]], "0": [[720, 1260]]}' data-name="BOXPARK Shoreditch">
   <div class="loc-top"><h3>BOXPARK Shoreditch</h3><span class="pill" data-pill>—</span></div>
   <p class="addr">Unit 56, 2-10 Bethnal Green Road, London E1 6GY</p>
   <p class="hrs">Mon 12:00–15:00 &amp; 17:00–21:30 · Tue–Sat 12:00–22:00 · Sun 12:00–21:00</p>
